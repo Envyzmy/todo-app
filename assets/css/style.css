@@ -1,0 +1,124 @@
+/* 
+ * File: assets/css/style.css
+ * Fungsi: Styling kustom untuk aplikasi To-Do List
+ */
+
+/* Warna tema kuning untuk To-Do List */
+.bg-warning-custom {
+    background-color: #ffc107 !important;
+}
+
+.text-warning-custom {
+    color: #ffc107 !important;
+}
+
+/* Spacing konsisten untuk semua elemen */
+.container {
+    max-width: 800px;
+}
+
+/* Jarak antar card dan elemen */
+.card {
+    margin-bottom: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border: 1px solid #e9ecef;
+    transition: none; /* Gak ada animasi */
+}
+
+.card:last-child {
+    margin-bottom: 0;
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    padding: 0.75rem 1.25rem;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+/* Jarak untuk alert */
+.alert {
+    border-radius: 0.375rem;
+    border: none;
+    margin-bottom: 1.5rem;
+    transition: none; /* Gak ada animasi */
+}
+
+/* Styling untuk list tugas */
+.list-group-item {
+    padding: 0.75rem 1rem;
+    transition: none; /* Gak ada animasi */
+    border: 1px solid #e9ecef;
+    margin-bottom: 0.25rem;
+    border-left: 3px solid #e9ecef;
+}
+
+.list-group-item.list-group-item-success {
+    background-color: #f8fff0;
+    border-color: #c3e6cb;
+    border-left-color: #28a745;
+}
+
+.list-group-item.list-group-item-warning {
+    background-color: #fff3cd;
+    border-color: #ffeaa7;
+    border-left-color: #ffc107;
+}
+
+/* Styling untuk tombol */
+.btn {
+    transition: none; /* Gak ada animasi */
+    margin-right: 0.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.btn:last-child {
+    margin-right: 0;
+}
+
+/* Styling untuk form input */
+.form-control {
+    margin-bottom: 0.5rem;
+}
+
+.form-control:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+/* Footer styling */
+footer {
+    margin-top: 3rem;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Jumbotron styling */
+.jumbotron {
+    border-radius: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Spacing konsisten */
+.mb-4 {
+    margin-bottom: 2rem !important;
+}
+
+.mt-4 {
+    margin-top: 2rem !important;
+}
+
+/* Tambahkan padding konsisten */
+.p-3 {
+    padding: 1rem !important;
+}
+
+/* Warna latar belakang card */
+.bg-light {
+    background-color: #f8f9fa !important;
+}

@@ -1,0 +1,18 @@
+# File dan folder yang gak perlu diupload ke GitHub
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Folder dependency (kalo ada nanti)
+node_modules/
+vendor/
+
+# File konfigurasi sensitif
+config/koneksi.php.bak
+*.env
+.env
+
+# Backup database
+*.sql.bak
+backup/
